@@ -1,0 +1,157 @@
+package utils
+
+// Victory cards
+const Estate models.VictoryCard = VictoryCard{
+	Name:          "Estate",
+	Cost:          2,
+	VictoryPoints: 1,
+}
+const Duchy VictoryCard = VictoryCard{
+	Name:          "Duchy",
+	Cost:          5,
+	VictoryPoints: 3,
+}
+const Province VictoryCard = VictoryCard{
+	Name:          "Province",
+	Cost:          8,
+	VictoryPoints: 6,
+}
+const Curse CurseCard = CurseCard{
+	Name:        "Curse",
+	Cost:        0,
+	CursePoints: -1,
+}
+
+// Special Victory cards
+var Gardens VictoryCard = VictoryCard{
+	Name:          "Gardens",
+	Cost:          4,
+	VictoryPoints: 0,
+}
+
+// Treasure cards
+const Copper TreasureCard = TreasureCard{
+	Name:           "Copper",
+	Cost:           0,
+	TreasureAmount: 1,
+}
+const Silver TreasureCard = TreasureCard{
+	Name:           "Silver",
+	Cost:           3,
+	TreasureAmount: 2,
+}
+const Gold TreasureCard = TreasureCard{
+	Name:           "Gold",
+	Cost:           6,
+	TreasureAmount: 3,
+}
+
+// Action cards
+const Adventurer ActionCard = ActionCard{
+	Name:          "Adventurer",
+	Cost:          6,
+	Actions:       0,
+	Buys:          0,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      2,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Ambassador ActionCard = ActionCard{
+	Name:          "Ambassador",
+	Cost:          3,
+	Actions:       1,
+	Buys:          0,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Bureaucrat ActionCard = ActionCard{
+	Name:          "Bureaucrat",
+	Cost:          4,
+	Actions:       1,
+	Buys:          0,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Cellar ActionCard = ActionCard{
+	Name:          "Cellar",
+	Cost:          2,
+	Actions:       1,
+	Buys:          0,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Chancellor ActionCard = ActionCard{
+	Name:          "Chancellor",
+	Cost:          3,
+	Actions:       0,
+	Buys:          0,
+	Money:         2,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Chapel ActionCard = ActionCard{
+	Name:          "Chapel",
+	Cost:          2,
+	Actions:       0,
+	Buys:          0,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const CouncilRoom ActionCard = ActionCard{
+	Name:          "Council Room",
+	Cost:          5,
+	Actions:       0,
+	Buys:          1,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      4,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Feast ActionCard = ActionCard{
+	Name:          "Feast",
+	Cost:          4,
+	Actions:       0,
+	Buys:          0,
+	Money:         0,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
+const Festival ActionCard = ActionCard{
+	Name:          "Festival",
+	Cost:          5,
+	Actions:       2,
+	Buys:          1,
+	Money:         2,
+	VictoryPoints: 0,
+	CardDraw:      0,
+	CardGain:      0,
+	CardTrash:     0,
+	CardDiscard:   0,
+}
